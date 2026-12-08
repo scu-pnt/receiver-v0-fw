@@ -2,7 +2,7 @@
 
 #define RCC_BASE    0x40021000
 #define GPIOA_BASE  0x50000000
-#define GPIOB_BASE  0x50004000
+#define GPIOB_BASE  0x50000400
 
 #define GPIO_MODER      0x00
 #define GPIO_OTYPER     0x04
